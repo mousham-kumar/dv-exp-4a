@@ -1,0 +1,30 @@
+data("airquality")
+
+ozone <- na.omit(airquality$Ozone)
+solar <- na.omit(airquality$Solar.R)
+wind  <- na.omit(airquality$Wind)
+temp  <- na.omit(airquality$Temp)
+
+par(mfrow = c(2, 2))
+
+boxplot(ozone,
+        main = "Ozone Concentration",
+        ylab = "Ozone (ppb)",
+        col = "lightblue")
+
+boxplot(solar,
+        main = "Solar Radiation",
+        ylab = "Solar.R (lang)",
+        col = "lightgreen")
+
+boxplot(wind,
+        main = "Wind Speed",
+        ylab = "Wind (mph)",
+        col = "lightyellow")
+
+boxplot(temp,
+        main = "Temperature",
+        ylab = "Temperature (°F)",
+        col = "lightpink")
+
+par(mfrow = c(1, 1))

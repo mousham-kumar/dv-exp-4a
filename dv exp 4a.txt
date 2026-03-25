@@ -1,0 +1,33 @@
+data("iris")
+
+boxplot(Sepal.Length ~ Species,
+        data = iris,
+        main = "Sepal Length by Species",
+        xlab = "Species",
+        ylab = "Sepal Length (cm)",
+        col = c("lightblue", "salmon", "lightgreen"),
+        border = "darkblue")
+
+boxplot(Petal.Width ~ Species,
+        data = iris,
+        main = "Petal Width by Species",
+        xlab = "Species",
+        ylab = "Petal Width (cm)",
+        col = c("skyblue", "orange", "lightpink"),
+        border = "black")
+
+boxplot(Sepal.Width ~ Species,
+        data = iris,
+        main = "Sepal Width by Species",
+        xlab = "Species",
+        ylab = "Sepal Width (cm)",
+        col = c("plum", "khaki", "lightcyan"),
+        border = "black")
+
+boxplot(Petal.Length ~ Species,
+        data = iris,
+        main = "Petal Length by Species",
+        xlab = "Species",
+        ylab = "Petal Length (cm)",
+        col = c("lightyellow", "lightcoral", "lightgreen"),
+        border = "black")
